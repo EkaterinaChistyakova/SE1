@@ -1,3 +1,8 @@
+//
+// This program is just an example one under VCS.
+// Author: Ekaterina Chistyakova, PZ-592
+// Year: 2026
+//
 // Учебная программа
 #include <iostream>
 
