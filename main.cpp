@@ -13,6 +13,7 @@ int main()
     cin >> b;
 
     cout << "Сумма: " << a + b << endl;
+    cout << "Разность: " << a - b << endl;
 
     return 0;
 }
